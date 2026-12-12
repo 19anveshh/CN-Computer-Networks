@@ -1,6 +1,6 @@
 # Linux Commands Lab — File Management & User Information
 
-**Subject:** Operating System (OS) / Linux  
+**Subject:** OS Operating System  
 **Environment:** Windows 11, Ubuntu/Linux terminal (Bash)  
 **User:** `anvesh` @ `LAPTOP-P84RJHIP`  
 **Working directory:** `~/linux_practice`  
@@ -12,11 +12,11 @@ To practice essential Linux commands for viewing system info, managing files and
 
 ## Screenshots
 
-- `screenshot_linux_commands_part1.png` — First half: system info (`pwd`, `whoami`, `date`, `cal`), file/directory operations (`mkdir`, `cd`, `echo`, `cat`, `cp`, `mv`, `touch`, `ls`, `ls -l`, `ls -a`, `head`, `tail`, `more`, `less`, `rm`), and navigation (`pwd`, `cd ..`, `ls`).
-- `screenshot_linux_commands_part2.png` — Second half: appending to a file (`echo >>`), viewing output (`cat`), interrupt (`^C`), manual page (`man ls`), navigation (`cd /`, `cd ~`, `pwd`), and user/boot info (`who -H`, `who -q`, `who -b`, `history`).
+- `screenshot_os_part1.png` — First half: system info (`pwd`, `whoami`, `date`, `cal`), file/directory operations (`mkdir`, `cd`, `echo`, `cat`, `cp`, `mv`, `touch`, `ls`, `ls -l`, `ls -a`, `head`, `tail`, `more`, `less`, `rm`), and navigation (`pwd`, `cd ..`, `ls`).
+- `screenshot_os_part2.png` — Second half: appending to a file (`echo >>`), viewing output (`cat`), interrupt (`^C`), manual page (`man ls`), navigation (`cd /`, `cd ~`, `pwd`), and user/boot info (`who -H`, `who -q`, `who -b`, `history`).
 
-![Part 1 — system info and file commands](screenshot_linux_commands_part1.png)
-![Part 2 — append, navigation, user & boot info](screenshot_linux_commands_part2.png)
+![Part 1 — system info and file commands](screenshot_os_part1.png)
+![Part 2 — append, navigation, user & boot info](screenshot_os_part2.png)
 
 ## Commands Executed and Output
 
