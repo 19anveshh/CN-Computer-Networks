@@ -186,3 +186,188 @@ Both experiments were executed successfully in VS Code on Windows 11:
 1. **Experiment 1:** All network diagnostic commands (`ipconfig`, `ipconfig /all`, `ping`, `nslookup`, `tracert`, `getmac`) ran successfully, confirming TCP/IP stack, gateway, external connectivity, DNS resolution, and routing are functional.
 
 2. **Experiment 2:** The DNS client-server application using TCP sockets successfully resolved valid domains (`www.google.com`, `github.com`) and correctly returned an error for invalid domains.
+
+---
+
+## Experiment 3: Linux File & Directory Management Commands
+
+**Aim:** To practice essential Linux commands for viewing system info, creating/managing files and directories, and reading file contents using a terminal (Bash).
+
+**Environment:** Windows 11, Ubuntu/Linux terminal (Bash), user `anvesh`  
+**Date:** 12 December 2026
+
+### Commands Executed and Output
+
+**1. `pwd` — Print working directory**
+Shows the absolute path of the current directory.
+```
+anvesh@LAPTOP-P84RJHIP:~$ pwd
+/home/anvesh
+```
+
+**2. `whoami` — Current logged-in user**
+Displays the username of the current user.
+```
+anvesh@LAPTOP-P84RJHIP:~$ whoami
+anvesh
+```
+
+**3. `date` — Current date and time**
+Displays the system date and time.
+```
+anvesh@LAPTOP-P84RJHIP:~$ date
+Sat Dec 12 08:51:32 UTC 2026
+```
+
+**4. `cal` — Calendar**
+Displays the calendar for the current month (December 2026).
+```
+anvesh@LAPTOP-P84RJHIP:~$ cal
+   December 2026
+Su Mo Tu We Th Fr Sa
+     1  2  3  4  5
+ 6  7  8  9 10 11 12
+13 14 15 16 17 18 19
+20 21 22 23 24 25 26
+27 28 29 30 31
+```
+
+**5. `mkdir -p linux_practice` — Create directory**
+Creates a new directory named `linux_practice`; `-p` creates parent directories as needed and does not error if the directory already exists.
+```
+anvesh@LAPTOP-P84RJHIP:~$ mkdir -p linux_practice
+anvesh@LAPTOP-P84RJHIP:~$ cd linux_practice
+```
+
+**6. `echo "..." > file` — Create a file with content**
+Writes the string "Hi, I am Anvesh" into a new file `anvesh.txt` (overwrites if it exists).
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ echo "Hi, I am Anvesh" > anvesh.txt
+```
+
+**7. `cat file` — Display file contents**
+Prints the entire contents of `anvesh.txt` to the terminal.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ cat anvesh.txt
+Hi, I am Anvesh
+```
+
+**8. `cp source destination` — Copy a file**
+Copies `anvesh.txt` to a new file `copy.txt`.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ cp anvesh.txt copy.txt
+```
+
+**9. `mv source destination` — Rename / move a file**
+Renames `copy.txt` to `renamed.txt`.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ mv copy.txt renamed.txt
+```
+
+**10. `touch file` — Create empty file / update timestamp**
+Creates an empty file `second.txt` (or updates its timestamp if it exists).
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ touch second.txt
+```
+
+**11. `ls` — List directory contents**
+Lists the files in the current directory: `anvesh.txt`, `renamed.txt`, `second.txt`.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ ls
+anvesh.txt  renamed.txt  second.txt
+```
+
+**12. `ls -l` — Long listing**
+Shows detailed file information: permissions, owner, group, size, modification date, and filename.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ ls -l
+total 8
+-rw-r--r-- 1 anvesh anvesh 16 Dec 12 08:51 anvesh.txt
+-rw-r--r-- 1 anvesh anvesh 16 Dec 12 08:52 renamed.txt
+-rw-r--r-- 1 anvesh anvesh  0 Dec 12 08:52 second.txt
+```
+
+**13. `ls -a` — List all files**
+Shows all files including hidden ones (those starting with `.`).
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ ls -a
+.  ..  anvesh.txt  renamed.txt  second.txt
+```
+
+**14. `head -n 1 file` — First line(s)**
+Displays the first line of `anvesh.txt`.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ head -n 1 anvesh.txt
+Hi, I am Anvesh
+```
+
+**15. `tail -n 1 file` — Last line(s)**
+Displays the last line of `anvesh.txt`.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ tail -n 1 anvesh.txt
+Hi, I am Anvesh
+```
+
+**16. `more file` — Paged file viewer**
+Views `anvesh.txt` one screen/page at a time (forward-only scrolling).
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ more anvesh.txt
+Hi, I am Anvesh
+```
+
+**17. `less file` — Interactive file viewer**
+Views `anvesh.txt` with backward and forward navigation; faster than `more` for large files.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ less anvesh.txt
+Hi, I am Anvesh
+```
+
+**18. `rm file` — Delete a file**
+Removes (deletes) the file `second.txt`.
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ rm second.txt
+```
+
+### Final Directory State
+After removing `second.txt`, the directory contains only:
+```
+anvesh@LAPTOP-P84RJHIP:~/linux_practice$ ls
+anvesh.txt  renamed.txt
+```
+
+### Screenshot
+- `screenshot_linux_commands.png` — Terminal session showing all the above Linux commands and their outputs.
+
+### Summary Table
+
+| Command | Purpose | Example from session |
+|---|---|---|
+| `pwd` | Print working directory | `/home/anvesh` |
+| `whoami` | Show current user | `anvesh` |
+| `date` | Show date/time | `Sat Dec 12 08:51:32 UTC 2026` |
+| `cal` | Show calendar | December 2026 |
+| `mkdir -p` | Create directory | `mkdir -p linux_practice` |
+| `cd` | Change directory | `cd linux_practice` |
+| `echo >` | Create file with text | `echo "Hi..." > anvesh.txt` |
+| `cat` | Display file content | `cat anvesh.txt` |
+| `cp` | Copy a file | `cp anvesh.txt copy.txt` |
+| `mv` | Rename/move a file | `mv copy.txt renamed.txt` |
+| `touch` | Create empty file | `touch second.txt` |
+| `ls` | List files | `ls` |
+| `ls -l` | Long detailed listing | `ls -l` |
+| `ls -a` | Include hidden files | `ls -a` |
+| `head -n` | Show first lines | `head -n 1 anvesh.txt` |
+| `tail -n` | Show last lines | `tail -n 1 anvesh.txt` |
+| `more` | Paged viewer (forward) | `more anvesh.txt` |
+| `less` | Paged viewer (bidirectional) | `less anvesh.txt` |
+| `rm` | Delete a file | `rm second.txt` |
+
+---
+
+## Conclusion
+
+All three experiments were executed successfully:
+
+1. **Experiment 1:** Network hardware identification and Windows troubleshooting commands (`ipconfig`, `ping`, `nslookup`, `tracert`, `getmac`) confirmed TCP/IP stack, gateway, DNS, and routing functionality.
+2. **Experiment 2:** The DNS client-server TCP socket application resolved valid domains and reported errors for invalid domains.
+3. **Experiment 3:** Linux file and directory commands (`pwd`, `whoami`, `date`, `cal`, `mkdir`, `cd`, `echo`, `cat`, `cp`, `mv`, `touch`, `ls`, `head`, `tail`, `more`, `less`, `rm`) were practiced successfully in a Bash terminal, covering system info, file creation, copying, renaming, listing, viewing, and deletion.
